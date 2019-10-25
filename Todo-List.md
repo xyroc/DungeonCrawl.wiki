@@ -21,3 +21,5 @@
 * A final loot room for every Dungeon - **DONE**
 
 * Rooms: Secret room, Kitchen, Smeltery, Mine, Builder's Room, An optional boss room for other mod's bosses, ... (Partially Done)
+
+* Suspicious Stews
