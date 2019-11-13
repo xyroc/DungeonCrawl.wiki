@@ -1,3 +1,6 @@
+**Version 1.5.1 and earlier:**
+* A rare crash issue
+
 **Version 1.4.0:**
 * Items do sometimes have enchantments with level 0
 * A potential crash issue with apotheosis
