@@ -1,4 +1,4 @@
-**Version 1.5.1 and earlier:**
+**Version 1.5.1 and 1.5.0:**
 * A rare crash issue
 
 **Version 1.4.0:**
