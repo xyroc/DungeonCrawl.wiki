@@ -23,3 +23,5 @@
 * Rooms: Secret room, Kitchen, Smeltery, Mine, Builder's Room, An optional boss room for other mod's bosses, ... (Partially Done)
 
 * Suspicious Stews - **DONE**
+
+* A Command to spawn dungeons manually
