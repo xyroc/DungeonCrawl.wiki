@@ -1,3 +1,1 @@
 Coming soon...
-
-![...](https://minerender.org/embed/model/?models=block/stone&shadow=true)
