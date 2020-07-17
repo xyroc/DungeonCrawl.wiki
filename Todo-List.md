@@ -1,5 +1,10 @@
 **Stuff that will most likely come in future updates:**
 
+* Random dungeon traits/layer types. (e.g. rare special rooms or layers with rails, mineshafts, etc...)
+
+___________________________________________________________
+
+
 * Biome-themed Dungeons (Desert, Jungle etc.) - **DONE**
 
 * Integration of Vanilla Loot Tables - **DONE**
