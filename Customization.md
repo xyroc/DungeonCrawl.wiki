@@ -7,11 +7,11 @@ A normal theme does have the parameters "normal", "solid", "stairs", "solid_stai
 
 Name | Use Case
 ---- | --------
-normal | The default non-solid block
-solid | The default solid block
-stairs | The non-solid stairs
-solid_stiars | The solid stairs
-floor | Used for the floor block type (non-solid)
+normal | A non-solid block
+solid | A solid block
+stairs | Non-solid stairs
+solid_stiars | Solid stairs
+floor | The floor (non-solid)
 material | Currently only used as loot in chests. (Loot function "dungeoncrawl:material_blocks") (non-solid)
 wall | A wall block (e.g. cobblestone wall). Used rarely, if at all. (non-solid)
 
