@@ -49,6 +49,7 @@ More information is coming soon...
 
 ## Custom Theme Randomizers
 
-## Custom Models
-
+# Models
 ## Model Creation
+
+## Custom Models
