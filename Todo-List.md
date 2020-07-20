@@ -1,13 +1,13 @@
 **Stuff that will most likely come in future updates:**
 
-* Random dungeon traits/layer types. (e.g. rare special rooms or layers with rails, mineshafts, etc...)
+- [ ] Random dungeon traits/layer types. (e.g. rare special rooms or layers with rails, mineshafts, etc...)
 
-* More models as always
+- [ ] More models as always
 
-* More configuration options
+- [ ] More configuration options
 
 ___
 
 * Rooms: Secret room, Kitchen, Smeltery, Mine, Builder's Room, An optional boss room for other mod's bosses, ... (Partially Done)
 
-* A Command to spawn dungeons manually
+- [ ] A Command to spawn dungeons manually
