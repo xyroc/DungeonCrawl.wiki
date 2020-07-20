@@ -3,6 +3,7 @@
 # Theming
 ## Custom Themes
 A theme defines the primary look of a dungeon, with each one of them having a unique ID (integer). If a theme uses an ID that is already in use by another theme, it will override that theme. For example, if you were to override the default theme with the id zero, then all you have to do is create a new theme with the same id (zero) and it will replace the original theme. Overriding the same ID multiple times is not recommended.
+
 A normal theme does have the parameters "normal", "solid", "stairs", "solid_stairs", "floor", "material", and "wall":
 
 Name | Use Case
