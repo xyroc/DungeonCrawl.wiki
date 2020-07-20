@@ -40,6 +40,24 @@ Here is an example for the "block" and "random_block" types:
     ]
 }
 ```
+If you wish, you can also add extra BlockState data to a block entry. The given properties will then be applied to the block (if applicable).
+Example: 
+
+```
+{
+    "type": "block",
+    "block": "minecraft:smooth_stone_slab",
+    "data": {
+        "type": "double"
+    }
+}
+```
+*Note the "data" section in the block entry. To find out the names of a block's properties and its values, inspect a block ingame with F3 and look at the properties on the right.*
+
+![](http://xiroc.ovh/dungeoncrawl/wiki/blockstate.png)
+
+
+
 More information is coming soon...
 
 
