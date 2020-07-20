@@ -112,7 +112,7 @@ A finished theme could look like this:
 }
 ```
 
-Once you have your finished theme file, place it in the datapack directory "data/dungeoncrawl/theming/themes/" or a subdirectory of it. Generally, all theming-related files (themes, sub-themes, randomizers, mappings) have to be located somewhere in "data/dungeoncrawl/theming/".
+Once you have your finished theme file, place it in the datapack directory **data/dungeoncrawl/theming/themes/** or a subdirectory of it. Generally, all theming-related files (themes, sub-themes, randomizers, mappings) have to be located somewhere in **data/dungeoncrawl/theming/**.
 
 ## Custom Sub-Themes (Coming Soon)
 
