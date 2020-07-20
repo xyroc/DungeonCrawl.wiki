@@ -52,8 +52,9 @@ Example:
     }
 }
 ```
-*Note the "data" section in the block entry. To find out the names of a block's properties and its values, inspect a block ingame with F3 and look at the properties on the right.*
+*Note the "data" section in the block entry.*
 
+To find out the names of a block's properties and its values, inspect a block ingame with F3 and look at the properties on the right.
 ![](http://xiroc.ovh/dungeoncrawl/wiki/blockstate.png)
 
 
