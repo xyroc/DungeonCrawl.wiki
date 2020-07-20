@@ -8,6 +8,6 @@
 ___
 Lower priority:
 
-* Rooms: Secret room, Kitchen, Smeltery, Mine, Builder's Room, An optional boss room for other mod's bosses, ... (Partially Done)
+* Rooms: Secret room, Kitchen, Smeltery, Mine, Builder's Room, An optional boss room for other mod's bosses, etc..
 
 - [ ] A Command to spawn dungeons manually
