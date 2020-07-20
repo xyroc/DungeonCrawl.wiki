@@ -11,9 +11,9 @@ normal | The default non-solid block
 solid | The default solid block
 stairs | The non-solid stairs
 solid_stiars | The solid stairs
-floor | Used for the floor block type
-material | Currently only used as loot in chests. (Loot function "dungeoncrawl:material_blocks")
-wall | A wall block (e.g. cobblestone wall). Used rarely, if at all.
+floor | Used for the floor block type (non-solid)
+material | Currently only used as loot in chests. (Loot function "dungeoncrawl:material_blocks") (non-solid)
+wall | A wall block (e.g. cobblestone wall). Used rarely, if at all. (non-solid)
 
 *Solid blocks replace air during the dungeon generation while non-solid ones do not. View the models section for more information.*
 
