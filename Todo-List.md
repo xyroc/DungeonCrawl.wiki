@@ -2,10 +2,9 @@
 
 - [ ] Random dungeon traits/layer types. (e.g. rare special rooms or layers with rails, mineshafts, etc...)
 
-* More models as always
-
 - [ ] More configuration options
 
+* As always, more models
 ___
 Low priority:
 
