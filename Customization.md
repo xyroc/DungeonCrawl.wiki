@@ -112,13 +112,13 @@ A finished theme could look like this:
 }
 ```
 
-## Custom Sub-Themes
+## Custom Sub-Themes (Coming Soon)
 
-## Custom Theme Mappings
+## Custom Theme Mappings (Coming Soon)
 
-## Custom Theme Randomizers
+## Custom Theme Randomizers (Coming Soon)
 
 # Models
-## Model Creation
+## Model Creation (Coming Soon)
 
-## Custom Models
+## Custom Models (Coming Soon)
