@@ -54,13 +54,63 @@ Example:
 ```
 *Note the "data" section in the block entry.*
 
-To find out the names of a block's properties and its values, inspect a block ingame with F3 and look at the properties on the right.
+To find out the names of a block's properties and its values, inspect a block ingame with F3 and look at the properties on the right:
 ![](http://xiroc.ovh/dungeoncrawl/wiki/blockstate.png)
 
+Now, all you have to do is assign a value to each parameter, set a value for the "id" field and set "type" to "theme" to mark the file as a theme file.
 
-
-More information is coming soon...
-
+A finished theme could look like this:
+```
+{
+	"type": "theme",
+	"id": 128,
+	"theme": {
+		"normal": {
+			"type": "random_block",
+			"blocks": [
+				{
+					"block": "minecraft:cobblestone",
+					"weight": 1
+				},
+				{
+					"block": "minecraft:smooth_stone_slab",
+					"data": {
+						"type": "double"
+					},
+					"weight": 1
+				}
+			]
+		},
+		"solid": {
+			"type": "block",
+			"block": "minecraft:piston",
+			"data": {
+				"facing": "up"
+			}
+		},
+		"floor": {
+			"type": "block",
+			"block": "minecraft:cracked_stone_bricks"
+		},
+		"stairs": {
+			"type": "block",
+			"block": "minecraft:cobblestone_stairs"
+		},
+		"solid_stairs": {
+			"type": "block",
+			"block": "minecraft:stone_brick_stairs"
+		},
+		"material": {
+			"type": "block",
+			"block": "minecraft:cracked_stone_bricks"
+		},
+		"wall": {
+			"type": "block",
+			"block": "minecraft:cobblestone_wall"
+		}
+	}
+}
+```
 
 ## Custom Sub-Themes
 
