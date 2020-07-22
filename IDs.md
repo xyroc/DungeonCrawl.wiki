@@ -24,3 +24,16 @@ ID | Sub-Theme
 6 | Desert
 8 | Nether Layer
 9 | Mossy Obsidian
+
+## Models
+
+ID | Model
+--- | ---
+0 | corridor
+1 | corridor_2
+2 | corridor_3
+3 | stone_corridor
+4 | corridor_fire
+5 | corridor_spawner
+--- | ---
+7 | corridor_secret_room_entrance
