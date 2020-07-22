@@ -36,8 +36,10 @@ ID | Model
 4 | corridor_fire
 5 | corridor_spawner
 7 | corridor_secret_room_entrance
+-- | --
 8 | corridor_room
 9 | corridor_light_feature *(unused)*
+-- | --
 15 | cake_room
 16 | corridor_linker
 17 | corridor_linker_2
@@ -45,4 +47,45 @@ ID | Model
 19 | corridor_linker_4
 20 | corridor_linker_5
 21 | rogue_entrance
+-- | --
 24 | food_side_room *(unused)*
+-- | --
+28 | large_corridor_start *(unused)*
+29 | large_corridor_straight *(unused)*
+30 | large_corridor_turn *(unused)*
+31 | large_corridor_open *(unused)*
+32 | forge
+33 | large_node
+34 | large_node_library
+35 | loot_room
+36 | node
+37 | node_fork
+38 | node_jukebox
+39 | node_catacomb_turn
+40 | node_catacomb_dead_end
+41 | node_turn
+42 | node_water
+43 | node_water_2
+44 | node_water_dead_end
+45 | node_water_fork
+46 | node_water_straight
+47 | node_prison_fork
+-- | --
+56 | node_connector
+57 | node_connector_2
+58 | node_connector_3
+59 | node_connector_4
+60 | node_connector_5
+-- | --
+64 | prison_cell *(unused)*
+-- | --
+70 | secret_room
+71 | spawner_room
+72 | staircase
+73 | stairs_top
+74 | stairs_bottom
+75 | stairs_bottom_2
+76 | starter_room
+77 | spawner_room_2
+78 | spawner_room_material
+79 | spawner_room_material_2
