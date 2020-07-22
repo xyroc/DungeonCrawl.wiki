@@ -35,8 +35,8 @@ ID | Model
 3 | stone_corridor
 4 | corridor_fire
 5 | corridor_spawner
-7 | corridor_secret_room_entrance
 -- | --
+7 | corridor_secret_room_entrance
 8 | corridor_room
 9 | corridor_light_feature *(unused)*
 -- | --
