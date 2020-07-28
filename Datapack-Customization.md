@@ -58,7 +58,7 @@ Example:
 To find out the names of a block's properties and its values, inspect a block ingame with F3 and look at the properties on the right:
 ![](http://xiroc.ovh/old/dungeoncrawl/wiki/blockstate.png)
 
-Now, all you have to do is assign a value to each parameter, set a value for the "id" field and set "type" to "theme" to mark the file as a theme file.
+Now, all that remains to do is to assign a value to each parameter, set a value for the "id" field and set "type" to "theme" to mark the file as a theme file.
 
 A finished theme could look like this:
 ```
