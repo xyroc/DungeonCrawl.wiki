@@ -282,7 +282,7 @@ Here is an example for the "block" and "random_block" types:
         "block": "minecraft:cobblestone"
     },
     "solid": {
-        "type": "random_block,
+        "type": "random_block",
         "blocks": [
             {
                 "block": "minecraft:stone_bricks",
