@@ -275,23 +275,25 @@ To create a theme, you will have to assign a value to each of those parameters. 
 Here is an example for the "block" and "random_block" types: 
 *(The parameter "normal" is assigned a value of the type "block", while "solid" is assigned one of the type "random_block")*
 
-```
-"normal": {
-    "type": "block",
-    "block": "minecraft:cobblestone"
-},
-"solid": {
-    "type": "random_block,
-    "blocks": [
-        {
-            "block": "minecraft:stone_bricks",
-            "weight": 1
-        },
-        {
-            "block": "minecraft:cracked_stone_bricks",
-            "weight": 3
-        }
-    ]
+```json
+{
+    "normal": {
+        "type": "block",
+        "block": "minecraft:cobblestone"
+    },
+    "solid": {
+        "type": "random_block,
+        "blocks": [
+            {
+                "block": "minecraft:stone_bricks",
+                "weight": 1
+            },
+            {
+                "block": "minecraft:cracked_stone_bricks",
+                "weight": 3
+            }
+        ]
+    }
 }
 ```
 If you wish, you can also add extra BlockState data to a block entry. The given properties will then be applied to the block (if applicable).
