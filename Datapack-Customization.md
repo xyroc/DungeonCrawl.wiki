@@ -113,7 +113,7 @@ Required Additional Information: *stage* **The stage parameter determines the lo
 Effect: Creates an enchanted book. The enchantment level depends on the loot level (stage parameter).*
 
 Implementation Example:
-´´´json
+```json
 {
     "type": "item",
     "name": "minecraft:air",
@@ -125,7 +125,7 @@ Implementation Example:
         }
     ]
 }
-´´´
+```
 **The item name "minecraft:air" does not matter in this case, since an enchanted book gets returned by the loot function anyway.**
 
 ### Material Blocks
@@ -133,7 +133,7 @@ Name: *dungeoncrawl:material_blocks*
 Required Additional Information: *None*
 Effect: Creates a stack of 16 - 32 blocks of the material value of either a theme or a sub-theme fitting for the biome the chest is in.
 Implementation Example:
-´´´json
+```json
 {
     "type": "item",
     "name": "minecraft:air",
@@ -144,7 +144,7 @@ Implementation Example:
         }
     ]
 }
-´´´
+```
 ### Random  Item
 Name: *dungeoncrawl:random_item*
 Required Additional Information: *stage* **The stage parameter determines the loot level of the item. This should be equal to the stage (dungeon layer) the loot table  with this function gets used in in most cases. Please note that this parameter might get renamed to "loot_level" in the future.**
@@ -159,7 +159,7 @@ Loot Level | Treasure File
 All oter levels | data/dungeoncrawl/treasure/stage_5.json
 
 Implementation Example:
-´´´json
+```json
 {
     "type": "item",
     "name": "minecraft:air",
@@ -171,7 +171,7 @@ Implementation Example:
         }
     ]
 }
-´´´
+```
 ### Random Potion
 Name: *dungeoncrawl:random_potion*
 ...
