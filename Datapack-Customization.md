@@ -117,10 +117,10 @@ Implementation Example:
 {
     "type": "item",
     "name": "minecraft:air",
-    "weight": 3,
+    "weight": 1,
     "functions": [
         {
-            "function": "dungeoncrawl:random_potion",
+            "function": "dungeoncrawl:enchanted_book",
             "stage": 1
         }
     ]
@@ -137,7 +137,7 @@ Implementation Example:
 {
     "type": "item",
     "name": "minecraft:air",
-    "weight": 4,
+    "weight": 1,
     "functions": [
         {
             "function": "dungeoncrawl:material_blocks"
