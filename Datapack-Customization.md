@@ -275,7 +275,7 @@ To create a theme, you will have to assign a value to each of those parameters. 
 Here is an example for the "block" and "random_block" types: 
 *(The parameter "normal" is assigned a value of the type "block", while "solid" is assigned one of the type "random_block")*
 
-```json
+```
 "normal": {
     "type": "block",
     "block": "minecraft:cobblestone"
