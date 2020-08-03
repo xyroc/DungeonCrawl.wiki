@@ -1,6 +1,6 @@
 [Home](https://github.com/XYROC/DungeonCrawl/wiki)
 
-**[Datapack Customization](https://github.com/XYROC/DungeonCrawl/wiki/Datapack-Customization)
+**[Datapack Customization](https://github.com/XYROC/DungeonCrawl/wiki/Datapack-Customization)**
 * [Loot](https://github.com/XYROC/DungeonCrawl/wiki/Datapack-Customization#loot)
     * []()
 * [Theming](https://github.com/XYROC/DungeonCrawl/wiki/Datapack-Customization#theming)
