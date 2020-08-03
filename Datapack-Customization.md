@@ -137,7 +137,7 @@ Name: **dungeoncrawl:material_blocks**
 
 Required Additional Information: **None**
 
-Effect: Creates a stack of 16 - 32 blocks of the material value of either a theme or a sub-theme fitting for the biome the chest is in.
+Effect: Creates a stack of 16 - 32 blocks of the material block of either a theme or a sub-theme fitting for the biome the chest is in.
 
 Implementation Example:
 ```json
@@ -267,7 +267,7 @@ floor | The floor (non-solid)
 material | Currently only used as loot in chests. (Loot function "dungeoncrawl:material_blocks") (non-solid)
 wall | A wall block (e.g. cobblestone wall). Used rarely, if at all. (non-solid)
 
-*Solid blocks replace air during the dungeon generation while non-solid ones do not. View the models section for more information.*
+*Solid blocks replace air during the dungeon generation while non-solid ones do not. View the [models section](https://github.com/XYROC/DungeonCrawl/wiki/Datapack-Customization#custom--models) for more information.*
 
 To create a theme, you will have to assign a value to each of those parameters. Each parameter can either have a value of the type "block" or of the type "random_block". As you probably expected, the "block" type does contain exactly one block while the "random_block" type contains multiple "block" type entries that have a weight value. The weight value defines, how likely an entry is to be chosen from all others. The higher the weight the higher the chance. If entry A has twice the weight of entry B, then chance of entry A to be chosen is twice as high as the chance of entry B.
 
