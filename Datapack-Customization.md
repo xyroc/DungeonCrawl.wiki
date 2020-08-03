@@ -1,5 +1,5 @@
 # General
-This section covers customization of Dungeon Crawl with datapacks. It is highly recommended to become familiar with the JSON-format before you start editing. Infomation on how to create a datapack can be found on the ![Minecraft Wiki](https://minecraft.gamepedia.com/Data_Pack).
+This section covers customization of Dungeon Crawl with datapacks. It is highly recommended to become familiar with the JSON-format before you start editing. Infomation on how to create a datapack can be found on the [Minecraft Wiki](https://minecraft.gamepedia.com/Data_Pack).
 # Loot
 ## The Datapack Structure
 ### Loot Tables
@@ -109,7 +109,11 @@ All treasure files can be overwritten by a datapack.
 Dungeon Crawl provides several loot functions. All of those loot functions and their effect, requirements, etc... are explained and listed below.
 ### Enchanted Book
 Name: **dungeoncrawl:enchanted_book**
-Required Additional Information: **stage** *The stage parameter determines the loot level of the item. This should be equal to the stage (dungeon layer) the loot table  with this function gets used in in most cases. Please note that this parameter might get renamed to "loot_level" in the future.*
+
+Required Additional Information: **stage**
+
+*The stage parameter determines the loot level of the item. This should be equal to the stage (dungeon layer) the loot table  with this function gets used in in most cases. Please note that this parameter might get renamed to "loot_level" in the future.*
+
 Effect: Creates an enchanted book. The enchantment level depends on the loot level (stage parameter).*
 
 Implementation Example:
@@ -130,8 +134,11 @@ Implementation Example:
 
 ### Material Blocks
 Name: **dungeoncrawl:material_blocks**
+
 Required Additional Information: **None**
+
 Effect: Creates a stack of 16 - 32 blocks of the material value of either a theme or a sub-theme fitting for the biome the chest is in.
+
 Implementation Example:
 ```json
 {
@@ -148,8 +155,12 @@ Implementation Example:
 *The item name "minecraft:air" does not matter in this case, since a stack of blocks gets created by the loot function anyway.*
 ### Random  Item
 Name: **dungeoncrawl:random_item**
-Required Additional Information: **stage** *The stage parameter determines the loot level of the item. This should be equal to the stage (dungeon layer) the loot table  with this function gets used in in most cases. Please note that this parameter might get renamed to "loot_level" in the future.*
+
+Required Additional Information: **stage**
+*The stage parameter determines the loot level of the item. This should be equal to the stage (dungeon layer) the loot table  with this function gets used in in most cases. Please note that this parameter might get renamed to "loot_level" in the future.*
+
 Effect: Creates a random enchanted item based on the loot level (stage parameter).
+
 This function uses the treasure files based on the rule below. For more information on that, visit the ![Treasure Files]() section.
 Loot Level | Treasure File
 ---------- | -------------
