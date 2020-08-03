@@ -102,7 +102,7 @@ A complete treasure file could look like this:
   }
 ]
 ```
-For more information on how the treasure files are used, see the ![Loot Function]() section.
+For more information on how the treasure files are used, see the [Loot Function](https://github.com/XYROC/DungeonCrawl/wiki/Datapack-Customization#random--item) section.
 All treasure files can be overwritten by a datapack.
 
 ## Loot Functions
@@ -161,7 +161,7 @@ Required Additional Information: **stage**
 
 Effect: Creates a random enchanted item based on the loot level (stage parameter).
 
-This function uses the treasure files based on the rule below. For more information on that, visit the ![Treasure Files]() section.
+This function uses the treasure files based on the rule below. For more information on that, visit the [Treasure Files](https://github.com/XYROC/DungeonCrawl/wiki/Datapack-Customization#treasure--files) section.
 Loot Level | Treasure File
 ---------- | -------------
 1 | data/dungeoncrawl/treasure/stage_1.json
