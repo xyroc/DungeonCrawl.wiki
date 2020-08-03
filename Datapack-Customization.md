@@ -168,7 +168,7 @@ Loot Level | Treasure File
 2 | data/dungeoncrawl/treasure/stage_2.json
 3 | data/dungeoncrawl/treasure/stage_3.json
 4 | data/dungeoncrawl/treasure/stage_4.json
-All oter levels | data/dungeoncrawl/treasure/stage_5.json
+All other levels | data/dungeoncrawl/treasure/stage_5.json
 
 Implementation Example:
 ```json
@@ -187,11 +187,68 @@ Implementation Example:
 *The item name "minecraft:air" does not matter in this case, since a random item gets created by the loot function anyway.*
 ### Random Potion
 Name: **dungeoncrawl:random_potion**
+
+Required Additional Information: **stage**
+*The stage parameter determines the loot level of the item. This should be equal to the stage (dungeon layer) the loot table  with this function gets used in in most cases. Please note that this parameter might get renamed to "loot_level" in the future.*
+
+Effect: Creates a random potion based on the loot level (stage parameter).
+
+Implementation Example:
+```json
+{
+    "type": "item",
+    "name": "minecraft:air",
+    "weight": 1,
+    "functions": [
+        {
+            "function": "dungeoncrawl:random_potion",
+            "stage": 1
+        }
+    ]
+}
+```
 ...
 ### Shield
+Name: **dungeoncrawl:shield**
+
+Required Additional Information: **None**
+
+Effect: Creates a shield with random patterns.
+
+Implementation Example:
+```json
+{
+    "type": "item",
+    "name": "minecraft:shield",
+    "weight": 1,
+    "functions": [
+        {
+            "function": "dungeoncrawl:shield"
+        }
+    ]
+}
+```
 
 ### Suspicious Stew
+Name: **dungeoncrawl:suspicious_stew**
 
+Required Additional Information: **None**
+
+Effect: Creates a suspicious stew with various random effects.
+
+Implementation Example:
+```json
+{
+    "type": "item",
+    "name": "minecraft:air",
+    "weight": 1,
+    "functions": [
+        {
+            "function": "dungeoncrawl:suspicious_stew"
+        }
+    ]
+}
+```
 *The item name "minecraft:air" does not matter in this case, since a suspious stew gets created by the loot function anyway.*
 ---
 # Theming
