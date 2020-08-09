@@ -10,7 +10,6 @@
     * [Sub-Themes](https://github.com/XYROC/DungeonCrawl/wiki/Datapack-Customization#custom-sub-themes-coming-soon)
     * [Theme Mappings](https://github.com/XYROC/DungeonCrawl/wiki/Datapack-Customization#custom-theme-mappings-coming-soon)
     * [Theme Randomizers](https://github.com/XYROC/DungeonCrawl/wiki/Datapack-Customization#custom-theme-randomizers-coming-soon)
-
-*[IDs](https://github.com/XYROC/DungeonCrawl/wiki/IDs)
+* [IDs](https://github.com/XYROC/DungeonCrawl/wiki/IDs)
 
 **[Todo-List](https://github.com/XYROC/DungeonCrawl/wiki/Todo-List)**
