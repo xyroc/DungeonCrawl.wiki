@@ -39,7 +39,11 @@ ID | Model
 7 | corridor_secret_room_entrance
 8 | corridor_room
 9 | corridor_light_feature *(unused)*
--- | --
+10 | ??
+11 | ??
+12 | ??
+13 | ??
+14 | ??
 15 | cake_room
 16 | corridor_linker
 17 | corridor_linker_2
