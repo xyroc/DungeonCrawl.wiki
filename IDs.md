@@ -39,11 +39,11 @@ ID | Model
 7 | corridor_secret_room_entrance
 8 | corridor_room
 9 | corridor_light_feature *(unused)*
-10 | *Coming Soon* *corridor/dark/* corridor
-11 | *Coming Soon* *corridor/dark/* corridor_2
-12 | *Coming Soon* *corridor/dark/* corridor_3
-13 | *Coming Soon* *corridor/dark/* corridor_spawner
-14 | *Coming Soon* *corridor/dark/* stone_corridor
+10 | *Coming Soon* **corridor/dark/** corridor
+11 | *Coming Soon* **corridor/dark/** corridor_2
+12 | *Coming Soon* **corridor/dark/** corridor_3
+13 | *Coming Soon* **corridor/dark/** corridor_spawner
+14 | *Coming Soon* **corridor/dark/** stone_corridor
 15 | cake_room
 16 | corridor_linker
 17 | corridor_linker_2
