@@ -1,7 +1,7 @@
 ## Themes
 ID | Theme | Introduced
 --- | --- | ---
-0 | Default | Introduced in version
+0 | Default | Legacy
 1 | Nether Layer | Legacy
 16 | Desert | Legacy
 17 | Badlands | Legacy
