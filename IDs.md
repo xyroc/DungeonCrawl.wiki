@@ -1,5 +1,5 @@
 ## Themes
-ID | Theme | Introduced in version
+ID | Theme | Introduced in Version
 --- | --- | ---
 0 | Default | Legacy
 1 | Nether Layer | Legacy
@@ -13,7 +13,7 @@ ID | Theme | Introduced in version
 
 ## Sub-Themes
 
-ID | Sub-Theme | Introduced in version
+ID | Sub-Theme | Introduced in Version
 --- | --- | ---
 0 | Oak | Legacy
 1 | Jungle | Legacy
@@ -27,7 +27,7 @@ ID | Sub-Theme | Introduced in version
 
 ## Models
 
-ID | Model | Introduced in version
+ID | Model | Introduced in Version
 --- | --- | ---
 0 | corridor | 2.0.0
 1 | corridor_2 | 2.0.0
