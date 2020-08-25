@@ -1,5 +1,5 @@
 ## Themes
-ID | Theme | Introduced
+ID | Theme | Introduced in version
 --- | --- | ---
 0 | Default | Legacy
 1 | Nether Layer | Legacy
