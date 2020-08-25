@@ -97,3 +97,4 @@ ID | Model
 77 | spawner_room_2
 78 | spawner_room_material
 79 | spawner_room_material_2
+80 | *Coming Soon*
