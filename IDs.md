@@ -74,10 +74,10 @@ ID | Model
 45 | node_water_fork
 46 | node_water_straight
 47 | node_prison_fork
-48 | *Coming Soon*
-49 | *Coming Soon*
-50 | *Coming Soon*
-51 | *Coming Soon*
+48 | *Coming Soon* **node/dark/** node_lava
+49 | *Coming Soon* **node/dark/** node_lava_fork
+50 | *Coming Soon* **node/dark/** node_lava_straight
+51 | *Coming Soon* **node/dark/** node_lava_dead_end
 -- | --
 56 | node_connector
 57 | node_connector_2
@@ -97,4 +97,4 @@ ID | Model
 77 | spawner_room_2
 78 | spawner_room_material
 79 | spawner_room_material_2
-80 | *Coming Soon*
+80 | *Coming Soon* **room/dark/** spawner_room
