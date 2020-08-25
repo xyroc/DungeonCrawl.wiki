@@ -74,6 +74,10 @@ ID | Model
 45 | node_water_fork
 46 | node_water_straight
 47 | node_prison_fork
+48 | *Coming Soon*
+49 | *Coming Soon*
+50 | *Coming Soon*
+51 | *Coming Soon*
 -- | --
 56 | node_connector
 57 | node_connector_2
