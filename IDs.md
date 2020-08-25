@@ -1,6 +1,6 @@
 ## Themes
 ID | Theme | Introduced
---- | ---
+--- | --- | ---
 0 | Default | Introduced in version
 1 | Nether Layer | Legacy
 16 | Desert | Legacy
@@ -14,7 +14,7 @@ ID | Theme | Introduced
 ## Sub-Themes
 
 ID | Sub-Theme | Introduced in version
---- | ---
+--- | --- | ---
 0 | Oak | Legacy
 1 | Jungle | Legacy
 2 | Birch | Legacy
@@ -28,14 +28,14 @@ ID | Sub-Theme | Introduced in version
 ## Models
 
 ID | Model | Introduced in version
---- | ---
+--- | --- | ---
 0 | corridor | 2.0.0
 1 | corridor_2 | 2.0.0
 2 | corridor_3 | 2.0.0
 3 | stone_corridor | 2.0.0
 4 | corridor_fire | 2.0.0
 5 | corridor_spawne | 2.0.0
--- | --
+-- | -- | --
 7 | corridor_secret_room_entrance | 2.0.0
 8 | corridor_room | Legacy
 9 | corridor_light_feature *(unused)* | 2.0.0
@@ -51,9 +51,9 @@ ID | Model | Introduced in version
 19 | corridor_linker_4 | 2.0.0
 20 | corridor_linker_5 | 2.0.0
 21 | rogue_entrance | 2.0.0
--- | --
+-- | -- | --
 24 | food_side_room *(unused)* | 2.0.0
--- | --
+-- | -- | --
 28 | large_corridor_start *(unused)* | 2.0.0
 29 | large_corridor_straight *(unused)* | 2.0.0
 30 | large_corridor_turn *(unused)* | 2.0.0
@@ -78,15 +78,15 @@ ID | Model | Introduced in version
 49 | *Coming Soon* **node/dark/** node_lava_fork | --
 50 | *Coming Soon* **node/dark/** node_lava_straight | --
 51 | *Coming Soon* **node/dark/** node_lava_dead_end | --
--- | --
+-- | -- | --
 56 | node_connector | 2.0.0
 57 | node_connector_2 | 2.0.0
 58 | node_connector_3 | 2.0.0
 59 | node_connector_4 | 2.0.0
 60 | node_connector_5 | 2.0.0
--- | --
+-- | -- | --
 64 | prison_cell *(unused)* | 2.0.0
--- | --
+-- | -- | --
 70 | secret_room | 2.0.0
 71 | spawner_room | 2.0.0
 72 | staircase | 2.0.0
