@@ -42,8 +42,8 @@ ID | Model | Introduced in Version
 10 | *Coming Soon* **corridor/dark/** corridor | --
 11 | *Coming Soon* **corridor/dark/** corridor_2 | --
 12 | *Coming Soon* **corridor/dark/** corridor_3 | --
-13 | *Coming Soon* **corridor/dark/** corridor_spawner | --
-14 | *Coming Soon* **corridor/dark/** stone_corridor | --
+13 | *Coming Soon* **corridor/dark/** corridor_4 | --
+14 | *Coming Soon* **corridor/dark/** corridor_spawner | --
 15 | cake_room | 2.0.0
 16 | corridor_linker | 2.0.0
 17 | corridor_linker_2 | 2.0.0
