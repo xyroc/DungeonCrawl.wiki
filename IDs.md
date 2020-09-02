@@ -34,7 +34,7 @@ ID | Model | Introduced in Version
 2 | corridor_3 | 2.0.0
 3 | stone_corridor | 2.0.0
 4 | corridor_fire | 2.0.0
-5 | corridor_spawne | 2.0.0
+5 | corridor_spawner | 2.0.0
 -- | -- | --
 7 | corridor_secret_room_entrance | 2.0.0
 8 | corridor_room | Legacy
@@ -84,6 +84,8 @@ ID | Model | Introduced in Version
 58 | node_connector_3 | 2.0.0
 59 | node_connector_4 | 2.0.0
 60 | node_connector_5 | 2.0.0
+61 | *Coming Soon* node_connector_trap | --
+62 | *Coming Soon* node_connector_catacomb | --
 -- | -- | --
 64 | prison_cell *(unused)* | 2.0.0
 -- | -- | --
@@ -98,3 +100,6 @@ ID | Model | Introduced in Version
 78 | spawner_room_material | 2.0.0
 79 | spawner_room_material_2 | 2.0.0
 80 | *Coming Soon* **room/dark/** spawner_room | --
+-- | -- | --
+100 | *Coming Soon* corridor_catacomb_spawner | --
+101 | *Coming Soon* corridor_catacomb_spawner_2 | --
