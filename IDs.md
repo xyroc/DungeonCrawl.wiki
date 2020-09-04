@@ -53,6 +53,7 @@ ID | Model | Introduced in Version
 21 | rogue_entrance | 2.0.0
 -- | -- | --
 24 | food_side_room *(unused)* | 2.0.0
+25 | *Coming Soon* tnt_trap_side_room | --
 -- | -- | --
 28 | large_corridor_start *(unused)* | 2.0.0
 29 | large_corridor_straight *(unused)* | 2.0.0
