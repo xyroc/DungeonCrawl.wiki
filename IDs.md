@@ -22,7 +22,7 @@ ID | Sub-Theme | Introduced in Version
 4 | Dark Oak | Legacy
 5 | Spruce | Legacy
 6 | Desert | Legacy
-8 | Nether Layer | Legacy
+8 | Nether | Legacy
 9 | Mossy Obsidian | Legacy
 
 ## Models
