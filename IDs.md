@@ -76,9 +76,6 @@ ID | Model | Introduced in Version
 46 | node_water_straight | 2.0.0
 47 | node_prison_fork | 2.0.0
 48 | *Coming Soon* **node/dark/** node_lava | --
-49 | *Coming Soon* **node/dark/** node_lava_fork | --
-50 | *Coming Soon* **node/dark/** node_lava_straight | --
-51 | *Coming Soon* **node/dark/** node_lava_dead_end | --
 -- | -- | --
 56 | node_connector | 2.0.0
 57 | node_connector_2 | 2.0.0
