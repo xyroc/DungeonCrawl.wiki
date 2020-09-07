@@ -37,7 +37,7 @@ ID | Model | Introduced in Version
 5 | corridor_spawner | 2.0.0
 -- | -- | --
 7 | corridor_secret_room_entrance | 2.0.0
-8 | corridor_room | Legacy
+8 | corridor_room | 2.0.0
 9 | corridor_light_feature *(unused)* | 2.0.0
 10 | *Coming Soon* **corridor/dark/** corridor | --
 11 | *Coming Soon* **corridor/dark/** corridor_2 | --
