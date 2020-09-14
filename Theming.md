@@ -3,14 +3,17 @@ A theme defines the primary look of a dungeon, with each one of them having a un
 
 To see a list of all used theme ids, visit the [IDs section](https://github.com/XYROC/DungeonCrawl/wiki/IDs).
 
-A normal theme does have the parameters "normal", "solid", "stairs", "solid_stairs", "floor", "material", and "wall":
+A normal theme does have the parameters "normal","normal_2" "solid", "stairs", "solid_stairs", "slab", "solid_slab", "floor", "material", and "wall":
 
 Name | Use Case
 ---- | --------
 normal | A non-solid block
+normal_2 | Used rarely, obsidian (non-solid)
 solid | A solid block
 stairs | Non-solid stairs
-solid_stiars | Solid stairs
+solid_stairs | Solid stairs
+slab | Non-solid slabs
+solid_slab | Solid slabs
 floor | The floor (non-solid)
 material | Currently only used as loot in chests. (Loot function "dungeoncrawl:material_blocks") (non-solid)
 wall | A wall block (e.g. cobblestone wall). Used rarely, if at all. (non-solid)
