@@ -25,7 +25,7 @@ ID | Sub-Theme | Introduced in Version
 6 | Desert | Legacy
 8 | Nether | Legacy
 9 | Mossy Obsidian | Legacy
-10 | Bastion (Unused) | Coming soon (1.16+)
+10 | Bastion (Unused) | 2.1.0 (1.16+)
 
 ## Models
 
@@ -41,11 +41,11 @@ ID | Model | Introduced in Version
 7 | corridor_secret_room_entrance | 2.0.0
 8 | corridor_room | 2.0.0
 9 | corridor_light_feature *(unused)* | 2.0.0
-10 | *Coming Soon* **corridor/dark/** corridor | --
-11 | *Coming Soon* **corridor/dark/** corridor_2 | --
-12 | *Coming Soon* **corridor/dark/** corridor_3 | --
-13 | *Coming Soon* **corridor/dark/** corridor_4 | --
-14 | *Coming Soon* **corridor/dark/** corridor_spawner | --
+10 | **corridor/dark/** corridor | 2.1.0
+11 | **corridor/dark/** corridor_2 | 2.1.0
+12 | **corridor/dark/** corridor_3 | 2.1.0
+13 | **corridor/dark/** corridor_4 | 2.1.0
+14 | **corridor/dark/** corridor_spawner | 2.1.0
 15 | cake_room | 2.0.0
 16 | corridor_linker | 2.0.0
 17 | corridor_linker_2 | 2.0.0
@@ -54,8 +54,8 @@ ID | Model | Introduced in Version
 20 | corridor_linker_5 | 2.0.0
 21 | rogue_entrance | 2.0.0
 -- | -- | --
-24 | food_side_room *(unused)* | 2.0.0
-25 | *Coming Soon* tnt_trap_side_room | --
+24 | food_side_room | 2.0.0
+25 | tnt_trap_side_room | 2.1.0
 -- | -- | --
 28 | large_corridor_start *(unused)* | 2.0.0
 29 | large_corridor_straight *(unused)* | 2.0.0
@@ -78,16 +78,16 @@ ID | Model | Introduced in Version
 46 | node_water_straight | 2.0.0
 47 | node_prison_fork | 2.0.0
 48 | node_prison | 2.0.0
-50 | *Coming Soon* **node/dark/** node_lava | --
-51 | *Coming Soon* **node/dark/** node_lava_2 | --
+50 | **node/dark/** node_lava | 2.1.0
+51 | **node/dark/** node_lava_2 | 2.1.0
 -- | -- | --
 56 | node_connector | 2.0.0
 57 | node_connector_2 | 2.0.0
 58 | node_connector_3 | 2.0.0
 59 | node_connector_4 | 2.0.0
 60 | node_connector_5 | 2.0.0
-61 | *Coming Soon* node_connector_trap | --
-62 | *Coming Soon* node_connector_catacomb | --
+61 | node_connector_trap | 2.1.0
+62 | node_connector_catacomb | 2.1.0
 -- | -- | --
 64 | prison_cell *(unused)* | 2.0.0
 -- | -- | --
@@ -101,7 +101,7 @@ ID | Model | Introduced in Version
 77 | spawner_room_2 | 2.0.0
 78 | spawner_room_material | 2.0.0
 79 | spawner_room_material_2 | 2.0.0
-80 | *Coming Soon* **room/dark/** spawner_room | --
+80 | **room/dark/** spawner_room | 2.1.0
 -- | -- | --
-100 | *Coming Soon* corridor_catacomb_spawner | --
-101 | *Coming Soon* corridor_catacomb_spawner_2 | --
+100 | corridor_catacomb_spawner | 2.1.0
+101 | corridor_catacomb_spawner_2 | 2.1.0
