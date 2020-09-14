@@ -201,7 +201,7 @@ As of version 2.1.0, a theme can require that a specific sub-theme is always use
 
 ```json
 {
-   "type": "theme,
+   "type": "theme",
    "id": 0,
    "sub_theme": 2,
    "theme": {}
