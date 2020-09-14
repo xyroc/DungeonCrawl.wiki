@@ -1,5 +1,5 @@
 # General
-This section covers customization of Dungeon Crawl 2.1 with datapacks. It is highly recommended to become familiar with the JSON-format before you start editing. Infomation on how to create a datapack can be found on the [Minecraft Wiki](https://minecraft.gamepedia.com/Data_Pack).
+This section covers customization of Dungeon Crawl 2.1.X with datapacks. It is highly recommended to become familiar with the JSON-format before you start editing. Infomation on how to create a datapack can be found on the [Minecraft Wiki](https://minecraft.gamepedia.com/Data_Pack).
 # Loot
 ## The Datapack Structure
 ### Loot Tables
