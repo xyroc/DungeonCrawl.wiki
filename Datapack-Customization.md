@@ -110,11 +110,11 @@ Dungeon Crawl provides several loot functions. All of those loot functions and t
 ### Enchanted Book
 Name: **dungeoncrawl:enchanted_book**
 
-Required Additional Information: **stage**
+Required Additional Information: **loot_level**
 
-*The stage parameter determines the loot level of the item. This should be equal to the stage (dungeon layer) the loot table  with this function gets used in in most cases. Please note that this parameter might get renamed to "loot_level" in the future.*
+*The loot level parameter determines "how good" the loot is supposed to be. In most cases, this should be equal to the stage (dungeon layer) the loot table with this function gets used in.*
 
-Effect: Creates an enchanted book. The enchantment level depends on the loot level (stage parameter).*
+Effect: Creates an enchanted book. The enchantment level depends on the loot level.*
 
 Implementation Example:
 ```json
@@ -125,7 +125,7 @@ Implementation Example:
     "functions": [
         {
             "function": "dungeoncrawl:enchanted_book",
-            "stage": 1
+            "loot_level": 1
         }
     ]
 }
@@ -156,10 +156,10 @@ Implementation Example:
 ### Random  Item
 Name: **dungeoncrawl:random_item**
 
-Required Additional Information: **stage**
-*The stage parameter determines the loot level of the item. This should be equal to the stage (dungeon layer) the loot table  with this function gets used in in most cases. Please note that this parameter might get renamed to "loot_level" in the future.*
+Required Additional Information: **loot_level**
+*The loot level parameter determines "how good" the loot is supposed to be. In most cases, this should be equal to the stage (dungeon layer) the loot table with this function gets used in.*
 
-Effect: Creates a random enchanted item based on the loot level (stage parameter).
+Effect: Creates a random enchanted item based on the loot level.
 
 This function uses the treasure files based on the rule below. For more information on that, visit the [Treasure Files](https://github.com/XYROC/DungeonCrawl/wiki/Datapack-Customization#treasure--files) section.
 Loot Level | Treasure File
@@ -179,7 +179,7 @@ Implementation Example:
     "functions": [
         {
             "function": "dungeoncrawl:random_item",
-            "stage": 1
+            "loot_level": 1
         }
     ]
 }
@@ -188,10 +188,10 @@ Implementation Example:
 ### Random Potion
 Name: **dungeoncrawl:random_potion**
 
-Required Additional Information: **stage**
-*The stage parameter determines the loot level of the item. This should be equal to the stage (dungeon layer) the loot table  with this function gets used in in most cases. Please note that this parameter might get renamed to "loot_level" in the future.*
+Required Additional Information: **loot_level**
+*The loot level parameter determines "how good" the loot is supposed to be. In most cases, this should be equal to the stage (dungeon layer) the loot table with this function gets used in.*
 
-Effect: Creates a random potion based on the loot level (stage parameter).
+Effect: Creates a random potion based on the loot level.
 
 Implementation Example:
 ```json
@@ -202,7 +202,7 @@ Implementation Example:
     "functions": [
         {
             "function": "dungeoncrawl:random_potion",
-            "stage": 1
+            "loot_level": 1
         }
     ]
 }
