@@ -6,6 +6,7 @@ This section covers customization of Dungeon Crawl with datapacks. It is highly 
     * [Loot Tables](https://github.com/XYROC/DungeonCrawl/wiki/Loot#loot-tables)
     * [Treasure Files](https://github.com/XYROC/DungeonCrawl/wiki/Loot#treasure-files)
     * [Loot Functions](https://github.com/XYROC/DungeonCrawl/wiki/Loot#loot-functions)
+
 * [Theming](https://github.com/XYROC/DungeonCrawl/wiki/Theming)
     * [Themes](https://github.com/XYROC/DungeonCrawl/wiki/Theming#custom-themes)
     * [~~Sub-Themes~~](https://github.com/XYROC/DungeonCrawl/wiki/Theming#custom-sub-themes-coming-soon)
