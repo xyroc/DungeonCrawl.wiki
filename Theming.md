@@ -68,53 +68,131 @@ Now, all that remains to do is to assign a value to each parameter, set a value 
 A complete theme could look like this:
 ```json
 {
-	"type": "theme",
-	"id": 128,
-	"theme": {
-		"normal": {
-			"type": "random_block",
-			"blocks": [
-				{
-					"block": "minecraft:cobblestone",
-					"weight": 1
-				},
-				{
-					"block": "minecraft:smooth_stone_slab",
-					"data": {
-						"type": "double"
-					},
-					"weight": 1
-				}
-			]
-		},
-		"solid": {
-			"type": "block",
-			"block": "minecraft:piston",
-			"data": {
-				"facing": "up"
-			}
-		},
-		"floor": {
-			"type": "block",
-			"block": "minecraft:cracked_stone_bricks"
-		},
-		"stairs": {
-			"type": "block",
-			"block": "minecraft:cobblestone_stairs"
-		},
-		"solid_stairs": {
-			"type": "block",
-			"block": "minecraft:stone_brick_stairs"
-		},
-		"material": {
-			"type": "block",
-			"block": "minecraft:cracked_stone_bricks"
-		},
-		"wall": {
-			"type": "block",
-			"block": "minecraft:cobblestone_wall"
-		}
-	}
+  "type": "theme",
+  "id": 0,
+  "theme": {
+    "normal": {
+      "type": "random_block",
+      "blocks": [
+        {
+          "block": "minecraft:cobblestone",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:stone_bricks",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:cracked_stone_bricks"
+        }
+      ]
+    },
+    "normal_2": {
+      "type": "block",
+      "block": "minecraft:obsidian"
+    },
+    "solid": {
+      "type": "random_block",
+      "blocks": [
+        {
+          "block": "minecraft:stone_bricks",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:cracked_stone_bricks",
+          "weight": 2
+        }
+      ]
+    },
+    "floor": {
+      "type": "random_block",
+      "blocks": [
+        {
+          "block": "minecraft:stone_bricks",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:cracked_stone_bricks"
+        }
+      ]
+    },
+    "stairs": {
+      "type": "random_block",
+      "blocks": [
+        {
+          "block": "minecraft:cobblestone_stairs",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:stone_brick_stairs",
+          "weight": 4
+        }
+      ]
+    },
+    "solid_stairs": {
+      "type": "random_block",
+      "blocks": [
+        {
+          "block": "minecraft:stone_brick_stairs",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:cobblestone_stairs"
+        }
+      ]
+    },
+    "material": {
+      "type": "random_block",
+      "blocks": [
+        {
+          "block": "minecraft:cobblestone",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:stone_bricks",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:gravel",
+          "weight": 2
+        }
+      ]
+    },
+    "slab": {
+      "type": "random_block",
+      "blocks": [
+        {
+          "block": "minecraft:cobblestone_slab",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:stone_brick_slab"
+        }
+      ]
+    },
+    "solid_slab": {
+      "type": "random_block",
+      "blocks": [
+        {
+          "block": "minecraft:cobblestone_slab"
+        },
+        {
+          "block": "minecraft:stone_brick_slab"
+        }
+      ]
+    },
+    "wall": {
+      "type": "random_block",
+      "blocks": [
+        {
+          "block": "minecraft:cobblestone_wall"
+        },
+        {
+          "block": "minecraft:stone_brick_wall"
+        }
+      ]
+    }
+  }
 }
 ```
 
