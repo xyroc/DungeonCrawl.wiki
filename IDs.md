@@ -8,7 +8,7 @@ ID | Theme | Introduced in Version
 48 | Bricks | Legacy
 49 | Bricks II | 2.0.0
 50 | Andesite | Legacy
-64 | Bastion (Unused) | Coming soon (1.16+)
+64 | Bastion (Unused) | 2.1.0 (1.16+)
 80 | Mossy | Legacy
 81 | Mossy Obsidian (Nether alternative) | Legacy
 
