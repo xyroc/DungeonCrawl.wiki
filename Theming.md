@@ -205,6 +205,7 @@ As of version 2.1.0, a theme can require that a specific sub-theme is always use
    "id": 0,
    "sub_theme": 2,
    "theme": {}
+}
 ```
 
 Once you have your finished theme file, place it in the datapack directory **data/dungeoncrawl/theming/themes/** or a subdirectory of it. Generally, all theming-related files (themes, sub-themes, randomizers, mappings) have to be located somewhere in **data/dungeoncrawl/theming/**.
