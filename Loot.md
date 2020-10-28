@@ -127,7 +127,7 @@ Implementation Example:
     ]
 }
 ```
-*The item name "minecraft:air" does not matter in this case, since an enchanted book gets created by the loot function anyway.*
+*The item name "minecraft:air" does not matter in this case, since an enchanted book gets created automatically by the loot function anyway.*
 
 ### Material Blocks
 Name: **dungeoncrawl:material_blocks**
@@ -149,7 +149,7 @@ Implementation Example:
     ]
 }
 ```
-*The item name "minecraft:air" does not matter in this case, since a stack of blocks gets created by the loot function anyway.*
+*The item name "minecraft:air" does not matter in this case, since a stack of blocks gets created automatically by the loot function anyway.*
 ### Random  Item
 Name: **dungeoncrawl:random_item**
 
@@ -182,7 +182,7 @@ Implementation Example:
     ]
 }
 ```
-*The item name "minecraft:air" does not matter in this case, since a random item gets created by the loot function anyway.*
+*The item name "minecraft:air" does not matter in this case, since a random item gets created automatically by the loot function anyway.*
 ### Random Potion
 Name: **dungeoncrawl:random_potion**
 
@@ -206,6 +206,7 @@ Implementation Example:
     ]
 }
 ```
+*The item name "minecraft:air" does not matter in this case, since a potion created automatically by the loot function anyway.*
 ### Shield
 Name: **dungeoncrawl:shield**
 
@@ -247,3 +248,4 @@ Implementation Example:
     ]
 }
 ```
+*The item name "minecraft:air" does not matter in this case, since an suspicious stew gets created automatically by the loot function anyway.*
