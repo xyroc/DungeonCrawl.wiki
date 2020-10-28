@@ -1,4 +1,4 @@
-*Datapack theming is broken in Dungeon Crawl 2.1.1! A version with a fix will be released soon.*
+**Datapack theming is broken in Dungeon Crawl 2.1.1! A version with a fix will be released soon.**
 
 ## Custom Themes
 A theme defines the primary look of a dungeon, with each one of them having a unique ID (integer). If a theme uses an ID that is already in use by another theme, it will override that theme. For example, if you were to override the default theme with the id zero, then all you have to do is create a new theme with the same id (zero) and it will replace the original theme.
