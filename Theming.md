@@ -11,7 +11,7 @@ Each theme has a unique ID. If a theme uses an ID that is already in use by anot
 
 **Please note that the success of overriding a theme purely by id depends on the order in which the files get loaded. Because of that, it is highly recommended to overwrite themes directly by creating the new theme in the same path where the original is located.**
 
-Overriding the same ID multiple times is not recommended.
+Overriding the same ID multiple times is not recommended and does not have any use.
 
 To see a list of all used theme ids, visit the [IDs section](https://github.com/XYROC/DungeonCrawl/wiki/IDs).
 
