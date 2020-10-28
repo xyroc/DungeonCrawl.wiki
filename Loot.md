@@ -154,6 +154,7 @@ Implementation Example:
 Name: **dungeoncrawl:random_item**
 
 Required Additional Information: **loot_level**
+
 *The loot level parameter determines "how good" the loot is supposed to be. In most cases, this should be equal to the stage (dungeon layer) the loot table with this function gets used in.*
 
 Effect: Creates a random enchanted item based on the loot level.
@@ -186,6 +187,7 @@ Implementation Example:
 Name: **dungeoncrawl:random_potion**
 
 Required Additional Information: **loot_level**
+
 *The loot level parameter determines "how good" the loot is supposed to be. In most cases, this should be equal to the stage (dungeon layer) the loot table with this function gets used in.*
 
 Effect: Creates a random potion based on the loot level.
