@@ -11,7 +11,7 @@ stage_1.json | Used in the first layer of a dungeon.
 stage_2.json | Used in the second layer of a dungeon.
 stage_3.json | Used in the third layer of a dungeon.
 stage_4.json | Used in the fourth layer of a dungeon.
-stage_5.json | Used in the fifth layer of a dungeon.
+stage_5.json | Used in the fifth and all following layers of a dungeon.
 supply_chest.json | Used in the starter room.
 treasure_room.json | Used in the final loot room.
 
