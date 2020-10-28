@@ -99,6 +99,8 @@ A complete treasure file could look like this:
   }
 ]
 ```
+To change a treasure file, simpy overwrite its file with a datapack.
+
 For more information on how the treasure files are used, see the [Loot Function](https://github.com/XYROC/DungeonCrawl/wiki/Datapack-Customization#random--item) section.
 All treasure files can be overwritten by a datapack.
 
