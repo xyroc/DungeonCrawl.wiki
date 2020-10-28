@@ -1,6 +1,10 @@
 # General
 
-This section covers customization of Dungeon Crawl with datapacks. It is highly recommended to become familiar with the JSON-format before you start editing. Infomation on how to create a datapack and how they work can be found on the [Minecraft Wiki](https://minecraft.gamepedia.com/Data_Pack).
+This section covers customization of Dungeon Crawl with datapacks. 
+
+It is highly recommended to become familiar with the JSON-format before you start editing. 
+
+Infomation on how to create a datapack and how they work can be found on the [Minecraft Wiki](https://minecraft.gamepedia.com/Data_Pack).
 
 * [Loot](https://github.com/XYROC/DungeonCrawl/wiki/Loot)
     * [Loot Tables](https://github.com/XYROC/DungeonCrawl/wiki/Loot#loot-tables)
