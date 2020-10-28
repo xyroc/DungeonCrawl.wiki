@@ -7,7 +7,7 @@ Dungeon Crawl already comes with a default set of themes, including the Default,
 
 You can also add entirely new themes. Those have to be located somewhere in **data/dungeoncrawl/theming/**, preferably in **data/dungeoncrawl/theming/themes/**.
 
-Each theme has a unique ID. If a theme uses an ID that is already in use by another theme, it will override that theme. For example, if you were to override the default theme with the id zero, then all you have to do is create a new theme with the same id (zero) and it will replace the original theme.
+Each theme has a unique ID. If a theme uses an ID that is already in use by another theme, it will override that theme. For example, if you were to override the default theme with the id zero, then you could create a new theme with the same id (zero) **instead of overwriting the file** and it will replace the original theme.
 
 **Please note that the success of overriding a theme purely by id depends on the order in which the files get loaded. Because of that, it is highly recommended to overwrite themes directly by creating the new theme in the same path where the original is located.**
 
