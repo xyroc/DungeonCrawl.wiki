@@ -52,7 +52,7 @@ ID | Model | Introduced in Version
 18 | corridor_linker_3 | 2.0.0
 19 | corridor_linker_4 | 2.0.0
 20 | corridor_linker_5 | 2.0.0
-21 | rogue_entrance | 2.0.0
+21 | roguelike_entrance | 2.0.0
 -- | -- | --
 24 | food_side_room | 2.0.0
 25 | tnt_trap_side_room | 2.1.0
