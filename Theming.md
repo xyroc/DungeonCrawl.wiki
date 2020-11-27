@@ -70,10 +70,9 @@ Example:
     }
 }
 ```
-*Note the "data" section in the block entry.*
+*Notice the "data" section in the block entry.*
 
-To find out the names of a block's properties and its values, inspect a block ingame with F3 and look at the properties on the right:
-![](http://xiroc.ovh/old/dungeoncrawl/wiki/blockstate.png)
+To find out the names of a block's properties and its values, inspect a block ingame with F3 and look at the properties on the right.
 
 Now, all that remains to do is to assign a value to each parameter, set a value for the "id" field and set "type" to "theme" to mark the file as a theme file.
 
