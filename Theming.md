@@ -3,7 +3,7 @@
 ## Custom Themes
 A theme defines the primary look of a dungeon. A large part of the blocks used in a dungeon are determined by a theme.
 
-Dungeon Crawl already comes with a default set of themes, including the Default, Bricks I and II, Desert and Badlands themes. You can overwrite any existing theme by overwriting its file through a datapack in the same way you would overwrite loot tables for example. Simply create a new file with the same name and the same path of the original.
+Dungeon Crawl already comes with a default set of themes, including the Default, Bricks I and II, Desert and Badlands themes. You can overwrite any existing theme by overwriting its file through a datapack in the same way you would overwrite loot tables. Simply create a new file with the same name and the same path of the original.
 
 You can also add entirely new themes. Those have to be located somewhere in **data/dungeoncrawl/theming/**, preferably in **data/dungeoncrawl/theming/themes/**.
 
