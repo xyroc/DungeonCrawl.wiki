@@ -185,6 +185,30 @@ Implementation Example:
 }
 ```
 *The item name "minecraft:air" does not matter in this case, since the loot function will automatically create a random item anyway.*
+### Special Item
+Name: **dungeoncrawl:special_item**
+
+Required Additional Information: **loot_level**
+
+*The loot level parameter determines "how good" the loot is supposed to be. In most cases, this should be equal to the stage (dungeon layer) the loot table with this function gets used in.*
+
+Effect: Creates a random special item (enchantments and custom name) based on the loot level.
+
+Implementation Example:
+```json
+{
+    "type": "item",
+    "name": "minecraft:air",
+    "weight": 6,
+    "functions": [
+        {
+            "function": "dungeoncrawl:special_item",
+            "loot_level": 1
+        }
+    ]
+}
+```
+*The item name "minecraft:air" does not matter in this case, since the loot function will automatically create a random item anyway.*
 ### Random Potion
 Name: **dungeoncrawl:random_potion**
 
