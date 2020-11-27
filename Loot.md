@@ -27,7 +27,8 @@ To change any of the loot tables, simply override it's file with a datapack.
 
 ### Treasure Files
 In Addition to the loot tables, there are also treasure item files located at **data/dungeoncrawl/treasure/**.
-These files are very similiar to loot_tables and are used to determine the item that is used when the **dungeoncrawl:random_item** loot function is used during loot generation for a chest. Each entry must and can only have a value for the item's resource name and it's weight:
+These files are very similiar to loot_tables and are used to determine the item that is used when the **dungeoncrawl:random_item** loot function is used during loot generation for a chest. Adding items to these files instead to the loot tables directly will make it easier to insert large quantities of items to the loot pool, since you won't to tweak the weights of all existing items in order to maintain a proper generation chance distribution.
+Each entry must and can only have a value for the item's resource name and it's weight:
 ```json
 {
     "item": "minecraft:leather_boots",
