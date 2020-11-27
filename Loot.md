@@ -4,7 +4,7 @@ All loot tables used for chests and similiar blocks are located at **data/dungeo
 Currently, it contains the following loot tables:
 File Name | Use Case
 --------- | --------
-kitchen.json | **currently unused**
+kitchen.json | Used in the food side room.
 library.json | Used in the large node with bookshelves.
 secret_room.json | Used in the secret room.
 stage_1.json | Used in the first layer of a dungeon.
