@@ -58,6 +58,21 @@ Here is an example for the "block" and "random_block" types:
     }
 }
 ```
+In the final theme file, all these block parameters need to be placed inside of a "theme" object:
+
+```
+{
+   "theme": {
+      "normal": {
+         "type": "block",
+         "block": "minecraft:cobblestone"
+      },
+      "solid": {...},
+      etc...
+   }
+}
+```
+
 If you wish, you can also add extra BlockState data to a block entry. The given properties will then be applied to the block (if applicable).
 Example: 
 
@@ -73,6 +88,8 @@ Example:
 *Notice the "data" section in the block entry.*
 
 To find out the names of a block's properties and its values, inspect a block ingame with F3 and look at the properties on the right.
+
+
 
 Now, all that remains to do is to assign a value to each parameter, set a value for the "id" field and set "type" to "theme" to mark the file as a theme file.
 
