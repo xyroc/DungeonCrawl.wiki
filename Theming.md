@@ -225,7 +225,7 @@ A complete theme could look like this:
 ```
 
 ### Requiring Sub-Themes
-As of version 2.1.0, a theme can require that a specific sub-theme is always used together with it. To clarify this: Theme A requiring sub-theme C, means that as soon as theme A is used for a dungeon layer, sub-theme C will be used automatically for that layer as well. This is only one-directional, so if sub-theme C gets used for a dungeon layer, it does not necessarily mean that theme A will be used for it as well. The current use case for this is the nether layer, because the nether theme should always be used together with the nether sub-theme.
+As of version 2.1.0, a theme can require that it will always be used together with a specific sub theme. To clarify this: Theme A requiring sub-theme C, means that as soon as theme A is used for a dungeon layer, sub-theme C will be used automatically for that layer as well. This is only one-directional, so if sub-theme C gets used for a dungeon layer, it does not necessarily mean that theme A will be used for it as well. The current use case for this is the nether layer, since the nether theme should always be used together with the nether sub-theme.
 
 ```json
 {
