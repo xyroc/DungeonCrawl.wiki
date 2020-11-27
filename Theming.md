@@ -231,6 +231,8 @@ To clarify this: Theme A requiring sub-theme C, means that as soon as theme A is
 
 The current use case for this is the nether layer, since the nether theme should always be used together with the nether sub-theme.
 
+A sub theme can be required by placing a "sub_theme" field in the json file and assigning it the id of a specific sub theme or the id of a sub theme randomizer.
+
 ```json
 {
    "type": "theme",
