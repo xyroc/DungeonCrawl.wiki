@@ -91,7 +91,7 @@ To find out the names of a block's properties and its values, inspect a block in
 
 
 
-Now, all that remains to do is to assign a value to each parameter, set a value for the "id" field and set "type" to "theme" to mark the file as a theme file.
+Now, all that remains to do is to assign a value to each block parameter, set a value for the "id" field and set "type" to "theme" to mark the file as a theme file.
 
 A complete theme could look like this:
 ```json
