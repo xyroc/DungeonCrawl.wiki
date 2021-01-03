@@ -115,7 +115,7 @@ Name: **dungeoncrawl:enchanted_book**
 
 Required Additional Information: **loot_level**
 
-*The loot level parameter determines "how good" the loot is supposed to be. In most cases, this should be equal to the stage (dungeon layer) the loot table with this function gets used in.*
+*The loot level parameter determines "how good" the loot is supposed to be. In most cases, this should be equal to the stage (dungeon layer) the loot table with this function is used in.*
 
 Effect: Creates an enchanted book. The enchantment level depends on the loot level.
 
@@ -161,7 +161,7 @@ Name: **dungeoncrawl:random_item**
 
 Required Additional Information: **loot_level**
 
-*The loot level parameter determines "how good" the loot is supposed to be. In most cases, this should be equal to the stage (dungeon layer) the loot table with this function gets used in.*
+*The loot level parameter determines "how good" the loot is supposed to be. In most cases, this should be equal to the stage (dungeon layer) the loot table with this function is used in.*
 
 Effect: Creates a random enchanted item based on the loot level.
 
@@ -194,7 +194,7 @@ Name: **dungeoncrawl:special_item**
 
 Required Additional Information: **loot_level**
 
-*The loot level parameter determines "how good" the loot is supposed to be. In most cases, this should be equal to the stage (dungeon layer) the loot table with this function gets used in.*
+*The loot level parameter determines "how good" the loot is supposed to be. In most cases, this should be equal to the stage (dungeon layer) the loot table with this function is used in.*
 
 Effect: Creates a random special item (enchantments and custom name) based on the loot level.
 
@@ -218,7 +218,7 @@ Name: **dungeoncrawl:random_potion**
 
 Required Additional Information: **loot_level**
 
-*The loot level parameter determines "how good" the loot is supposed to be. In most cases, this should be equal to the stage (dungeon layer) the loot table with this function gets used in.*
+*The loot level parameter determines "how good" the loot is supposed to be. In most cases, this should be equal to the stage (dungeon layer) the loot table with this function is used in.*
 
 Effect: Creates a random potion based on the loot level.
 
