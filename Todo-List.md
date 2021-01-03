@@ -1,8 +1,8 @@
 **Stuff that will most likely come in future updates:**
 
-- [ ] Overhaul of the catacomb layer
+- [ ] Catacomb layer rework
 
-- [ ] Overhaul of the hell layer
+- [ ] Hell layer rework
 
 - [ ] Random dungeon traits/layer types. (e.g. rare special rooms or layers with rails, mineshafts, etc...)
 
