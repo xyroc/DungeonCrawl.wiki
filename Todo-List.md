@@ -4,6 +4,8 @@
 
 - [ ] Hell layer overhaul
 
+- [ ] New special items / Special item system overhaul
+
 - [ ] Random dungeon traits/layer types. (e.g. rare special rooms or layers with rails, mineshafts, etc...)
 
 - [ ] More configuration options
