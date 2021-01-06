@@ -86,7 +86,7 @@ ID | Model | Introduced in Version
 58 | node_connector_3 | 2.0.0
 59 | node_connector_4 | 2.0.0
 60 | node_connector_5 | 2.0.0
-61 | node_connector_trap | 2.1.0
+61 | node_connector_basic | 2.2.4
 62 | node_connector_catacomb | 2.1.0
 -- | -- | --
 64 | prison_cell *(unused)* | 2.0.0
