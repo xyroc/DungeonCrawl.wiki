@@ -1,5 +1,3 @@
-**Datapack theming is broken in Dungeon Crawl 2.1.1! A version with a fix will be released soon.**
-
 ## Custom Themes
 A theme defines the primary look of a dungeon. A large part of the blocks used in a dungeon are determined by a theme.
 
