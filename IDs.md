@@ -1,3 +1,5 @@
+**The upcoming release 2.3 and all following releases won't use ID's anymore.**
+
 ## Themes
 ID | Theme | Introduced in Version
 --- | --- | ---
