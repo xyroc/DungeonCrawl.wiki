@@ -6,7 +6,7 @@
 
 - [ ] New special items / Special item system overhaul
 
-- [ ] Get rid of the ID system. Identify themes, sub themes and models through their file path instead.
+- [ ] Get rid of the ID system. Identify themes, sub themes and models with their file path instead.
 
 - [ ] More configuration options
 
