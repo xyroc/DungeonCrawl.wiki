@@ -8,8 +8,6 @@
 
 - [ ] Get rid of the ID system. Identify themes, sub themes and models through their file path instead.
 
-- [ ] Random dungeon traits/layer types. (e.g. rare special rooms or layers with rails, mineshafts, etc...)
-
 - [ ] More configuration options
 
 - [ ] Fabric support
