@@ -12,6 +12,8 @@
 
 - [ ] More configuration options
 
+- [ ] Fabric support
+
 * As always, more models
 ___
 Lower priority:
