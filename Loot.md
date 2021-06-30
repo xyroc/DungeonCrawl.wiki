@@ -1,4 +1,3 @@
-## The Datapack Structure
 ### Loot Tables
 All loot tables used for chests and barrels are located in **data/dungeoncrawl/loot_tables/chests/**.
 Currently, it contains the following loot tables:
