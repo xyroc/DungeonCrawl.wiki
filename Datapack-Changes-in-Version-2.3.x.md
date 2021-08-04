@@ -1,5 +1,5 @@
 ## Keys
-IDs are no longer the primary way to indentify themes and the like.
+IDs are no longer the primary way to indentify themes.
 Instead, "keys" are used.
 
 A key is a modified version of the path of a file inside a datapack.
@@ -18,11 +18,11 @@ The path is the bit that comes after the namespace directory:
     * `my_directory` <- the path begins here
       * `file.txt`
 
-The key for `file.txt` would be `somedatapack:my_directory/file.txt`
+The key for `file.txt` would be `somedatapack:my_directory/file.txt`.
 
 However, we usually do not use the full path, but a shortened version of it instead:
-* The file ending is left out
-* Redundant directories at the beginning are left out. 
+* File endings are left out
+* Redundant directories at the beginning are left out.
 
 A "redundant directory" is a directory that is included in every single path of a specific datapack content type.
 
@@ -32,7 +32,9 @@ For example, have a look at Minecraft's loot table structre:
     * `loot_tables`
       * *contains all loot tables*
 
-Since all loot tables have to be in the `loot_tables` directory or a subdirectory of it, the `loot_tables` directory can simply be left out to keep it simple. However, this does **not** mean that you can leave out any directory simply because all of your files are inside of it.
+Since all loot tables have to be in the `loot_tables` directory or a subdirectory of it, all loot table paths would begin with `loot_tables/`.
+
+However, this does **not** mean that you can leave out any directory simply because all of your files are inside of it. The part of the path you have to leave out should be specified and is always the same.
 
 Let's say we have two loot tables `common_loot.json` and `rare_loot.json`:
 * `data`
@@ -60,9 +62,9 @@ The key of `rare_loot.json` would be `minecraft:special/rare_loot` since the `lo
     * `theming`
       * `mappings`
         * `primary`
-          * *contains mappings that map biomes to primary themes*
+          * *contains mappings that map biomes to primary themes, short "primary mappings"*
         * `secondary`
-          * *contains mappings that map biomes to secondary themes*
+          * *contains mappings that map biomes to secondary themes, short "secondary mappings"*
 
 * In addition, mappings no longer map biomes directly to themes / randomizers, but to a whole list of themes instead:
 
@@ -77,7 +79,7 @@ where 2 would be the id of a theme or a randomizer
 **New:**
 ```json
 {
-  "minecraft:jungle": [{"key": "dungeoncrawl:vanilla/jungle/default", "weight": 1}]
+  "minecraft:jungle": [ { "key": "dungeoncrawl:vanilla/jungle/default", "weight": 1 } ]
 }
 ```
 Biomes are now mapped to a list of entries like this:
