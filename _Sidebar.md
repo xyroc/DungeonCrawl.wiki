@@ -1,3 +1,5 @@
+**Dungeon Crawl Version 2.2**
+
 **[Home](https://github.com/xyroc/DungeonCrawl/wiki)**
 
 **[Datapack Customization](https://github.com/xyroc/DungeonCrawl/wiki/Datapack-Customization)**
