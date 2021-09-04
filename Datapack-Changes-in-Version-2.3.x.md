@@ -20,7 +20,7 @@ data
 
 Since all loot tables have to be in the `loot_tables` directory or a subdirectory of it, all loot table paths would begin with `loot_tables/`, and therefore that part is simply left out.
 
-However, this does **not** mean that you can leave out any directory only because all of your files are somewhere inside of it. The part of the path you have to leave out should be specified and always remains the same.
+However, this does **not** mean that you can leave out any directory only because all of your files are somewhere inside of it. The part of the path you have to leave out should be specified and is always the same.
 
 Let's say we have two loot tables `common_loot.json` and `rare_loot.json`:
 ```
