@@ -5,7 +5,7 @@ Instead, "keys" are used.
 A key is a modified version of the path of a file inside a datapack.
 It consists of a namespace and a path: `namespace:path`.
 
-However, we do not use the full path, but a shortened version of it instead:
+However, we usually do not use the full path for the key, but a shortened version of it instead:
 * File endings are left out
 * Redundant directories at the beginning are left out.
 
