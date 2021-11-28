@@ -89,7 +89,65 @@ Biomes are now mapped to a list of entries like this:
 ```
 The `key` fields should hold the keys of primary or secondary themes, depending on which type of theme you are mapping to.
 
-The `weight` fields hold the weights of those themes, just like the weights of items in a loot table. You can also leave the weight out. A weight value of 1 will be used in that case.
+The `weight` fields hold the weights of those themes, just like the weights of items in a loot table. It is optional and will default to one if it is left out.
 ### Primary and Secondary Themes
+* Added a new block type called `pattern`
+     * Places blocks not randomly, but in a pattern
+     * Supports multiple types:
+          * `checkerboard`
+               * Takes two block types and places them in a checkerboard pattern.
+               * Note: the name of this type is inconsistent across different 2.3.x versions. Use `checkerboard` for version 2.3.3 and later.
+          * `terracotta`
+               * Places a terracotta block in a repeating pattern.
+          The type to be used has to be declared with the `pattern_type` field.
+     * Implementation examples:
+     ```json
+     {
+          "type": "pattern",
+          "pattern_type": "checkerboard",
+          "block_1": {
+               "type": "block",
+               "block": "minecraft:light_blue_terracotta"
+          },
+          "block_2": {
+               "type": "block",
+               "block": "minecraft:white_terracotta"
+          }
+     }
+     ```
+     ```json
+     {
+          "type": "pattern",
+          "pattern_type": "terracotta",
+          "block": {
+               "type": "block",
+               "block": "minecraft:red_glazed_terracotta"
+          }
+     }
+     ```
 #### Primary Themes
+* Primary themes (previously just "Themes") have been moved. They are now located in `data/dungeoncrawl/theming/primary_themes/`.
+* The `type` field (which previously declared if the file as a primary theme, secondary theme, randomizer or mapping) is no longer part of the file.
+* The `id` field is now optional. It should be kept for already existing themes, but left out of any new themes you create.
+* The `secondary_theme` field now takes an array of weighted secondary themes instead of a single id. Example:
+```json
+     "secondary_theme": [{"key": "dungeoncrawl:vanilla/default", "weight": 2}, {"key": "dungeoncrawl:vanilla/bricks"}]
+```
+* Theme field changes:
+     * `normal`
+          * Renamed to `generic`
+     * `normal_2`
+          * Removed
+     * `fencing`
+          * New field
+          * Used for fencings and barricades. Most themes use `minecraft:iron_bars` for it.
+     * `fluid`
+          * New field
+          * Defines the fluid block to be used. Most themes use `minecraft:water` for it. Despite this being called "fluid", you can use any block for it.
+     * `pillar`
+          * New field
+          * Used for pillars in rooms. Usually similar to the `solid` field.
 #### Secondary Themes
+* Secondary themes (previously "Sub-themes") have been moved. They are now located in `data/dungeoncrawl/theming/secondary_themes/`.
+* The `type` field (which previously declared if the file as a primary theme, secondary theme, randomizer or mapping) is no longer part of the file.
+* The `id` field is now optional. It should be kept for already existing themes, but left out of any new themes you create.
