@@ -131,7 +131,10 @@ The `weight` fields hold the weights of those themes, just like the weights of i
 * The `id` field is now optional. It should be kept for already existing themes, but left out of any new themes you create.
 * The `secondary_theme` field now takes an array of weighted secondary themes instead of a single id. Example:
 ```json
-     "secondary_theme": [{"key": "dungeoncrawl:vanilla/default", "weight": 2}, {"key": "dungeoncrawl:vanilla/bricks"}]
+     "secondary_theme": [
+          {"key": "dungeoncrawl:vanilla/default", "weight": 2},
+           {"key": "dungeoncrawl:vanilla/bricks"}
+      ]
 ```
 * Theme field changes:
      * `normal`
