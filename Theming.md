@@ -241,9 +241,3 @@ A sub theme can be required by placing a "sub_theme" field in the json file and 
 ```
 
 Once you have your finished theme file, place it in the datapack directory **data/dungeoncrawl/theming/themes/** or any subdirectory of it. Generally, all theming-related files (themes, sub-themes, randomizers, mappings) have to be located somewhere in **data/dungeoncrawl/theming/**.
-
-## Custom Sub-Themes (Coming Soon)
-
-## Custom Theme Mappings (Coming Soon)
-
-## Custom Theme Randomizers (Coming Soon)
