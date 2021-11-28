@@ -133,8 +133,8 @@ The `weight` fields hold the weights of those themes, just like the weights of i
 ```json
      "secondary_theme": [
           {"key": "dungeoncrawl:vanilla/default", "weight": 2},
-           {"key": "dungeoncrawl:vanilla/bricks"}
-      ]
+          {"key": "dungeoncrawl:vanilla/bricks"}
+     ]
 ```
 * Theme field changes:
      * `normal`
