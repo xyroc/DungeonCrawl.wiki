@@ -129,7 +129,7 @@ The `weight` fields hold the weights of those themes, just like the weights of i
 * Primary themes (previously just "Themes") have been moved. They are now located in `data/dungeoncrawl/theming/primary_themes/`.
 * The `type` field (which previously declared if the file as a primary theme, secondary theme, randomizer or mapping) is no longer part of the file.
 * The `id` field is now optional. It should be kept for already existing themes, but left out of any new themes you create.
-* The `secondary_theme` field now takes an array of weighted secondary themes instead of a single id. Example:
+* The `sub_theme` field was renamed to `secondary_theme` and takes an array of weighted secondary themes instead of a single id now. Example:
 ```json
      "secondary_theme": [
           {"key": "dungeoncrawl:vanilla/default", "weight": 2},
