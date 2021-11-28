@@ -99,7 +99,7 @@ The `weight` fields hold the weights of those themes, just like the weights of i
                * Note: the name of this type is inconsistent across different 2.3.x versions. Use `checkerboard` for version 2.3.3 and later.
           * `terracotta`
                * Places a terracotta block in a repeating pattern.
-          The type to be used has to be declared with the `pattern_type` field.
+     * The type to be used has to be declared with the `pattern_type` field.
      * Implementation examples:
      ```json
      {
