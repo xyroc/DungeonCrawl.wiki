@@ -7,4 +7,4 @@
 **Legacy Wiki for Version 2.2**
  * [IDs](https://github.com/xyroc/DungeonCrawl/wiki/IDs)
  * [Loot](https://github.com/xyroc/DungeonCrawl/wiki/Loot)
- * [Theming](https://github.com/xyroc/DungeonCrawl/wiki/Theming)
+ * [Theming](https://github.com/xyroc/DungeonCrawl/wiki/2.2.x-Theming)
