@@ -1,3 +1,3 @@
-**[Changes in Version 2.3](https://github.com/xyroc/DungeonCrawl/wiki/Datapack-Changes-in-Version-2.3.x)**
-
 **[Home](https://github.com/xyroc/DungeonCrawl/wiki)**
+
+**[Changes in Version 2.3](https://github.com/xyroc/DungeonCrawl/wiki/Datapack-Changes-in-Version-2.3.x)**
