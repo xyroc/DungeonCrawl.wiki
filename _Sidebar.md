@@ -5,6 +5,6 @@
 
 
 **[Legacy Wiki for Version 2.2](https://github.com/xyroc/DungeonCrawl/wiki/2.2.x-Datapack-Customization)**
- * [IDs](https://github.com/xyroc/DungeonCrawl/wiki/IDs)
+ * [IDs](https://github.com/xyroc/DungeonCrawl/wiki/2.2.x-IDs)
  * [Loot](https://github.com/xyroc/DungeonCrawl/wiki/Loot)
  * [Theming](https://github.com/xyroc/DungeonCrawl/wiki/2.2.x-Theming)
