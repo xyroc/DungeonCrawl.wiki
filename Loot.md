@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> This page is part of the older wiki for `2.2.x` versions of the mod. Not all the concepts introduced carry over to newer versions.
+
 ### Loot Tables
 All loot tables used for chests and barrels are located in **data/dungeoncrawl/loot_tables/chests/**.
 Currently, it contains the following loot tables:
