@@ -1,6 +1,12 @@
 **[Home](https://github.com/xyroc/DungeonCrawl/wiki)**
 
+**[2.3.x Configuration File](https://github.com/xyroc/DungeonCrawl/wiki/2.3.x-Configuration-File)**
+
 **[2.3.x Theming](https://github.com/xyroc/DungeonCrawl/wiki/2.3.x-Theming)**
+
+**[2.3.x Loot Modifications](https://github.com/xyroc/DungeonCrawl/wiki/2.3.x-Loot-Modifications)**
+
+**[2.3.x Spawner Modifications](https://github.com/xyroc/DungeonCrawl/wiki/2.3.x-Mob-Spawner-Modifications)**
 
 **[2.3.x Update Primer](https://github.com/xyroc/DungeonCrawl/wiki/Datapack-Changes-in-Version-2.3.x)**
 
